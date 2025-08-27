@@ -105,6 +105,5 @@ public class Pessoa {
         setCelular(ent.nextLine());
         System.out.print("Idade          : ");
         setIdade(Integer.parseInt(ent.nextLine()));
-        // Não fechar Scanner aqui para não fechar System.in
     }
 }

@@ -90,7 +90,5 @@ public class Colaborador extends Pessoa {
 
         System.out.print("Salário        : ");
         setSalario(Double.parseDouble(ent.nextLine()));
-
-        // Não fechar o Scanner aqui para não fechar System.in
     }
 }
