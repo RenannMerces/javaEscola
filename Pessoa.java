@@ -3,6 +3,7 @@ package escola;
 import java.util.Scanner;
 
 public class Pessoa {
+    protected static final Scanner ent = new Scanner(System.in);
     //*------------------ Atributos----------------*//
     String matricula, nome, celular;
     int idade;
@@ -96,14 +97,13 @@ public class Pessoa {
     }
 
     public void entrada() {
-        Scanner ent = new Scanner(System.in);
-        System.out.print("Matrícula      : ");
-        setMatricula(ent.nextLine());
-        System.out.print("Nome           : ");
-        setNome(ent.nextLine());
-        System.out.print("Celular        : ");
-        setCelular(ent.nextLine());
-        System.out.print("Idade          : ");
-        setIdade(Integer.parseInt(ent.nextLine()));
-    }
+            System.out.print("Matrícula      : ");
+            setMatricula(ent.nextLine());
+            System.out.print("Nome           : ");
+            setNome(ent.nextLine());
+            System.out.print("Celular        : ");
+            setCelular(ent.nextLine());
+            System.out.print("Idade          : ");
+            setIdade(Integer.parseInt(ent.nextLine()));
+        }
 }

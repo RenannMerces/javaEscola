@@ -2,6 +2,8 @@ package escola;
 
 import java.util.Scanner;
 
+import escola.Pessoa;
+
 public class Colaborador extends Pessoa {
       //*------------------ Atributos----------------*//
     int codigoCarreira;
@@ -80,14 +82,9 @@ public class Colaborador extends Pessoa {
     }
 
     public void entrada() {
-        Scanner ent = new Scanner(System.in);
-
-        // Reaproveitamento do método entrada da superclasse.
         super.entrada();
-
         System.out.print("Código Carreira: ");
         setCodigoCarreira(Integer.parseInt(ent.nextLine()));
-
         System.out.print("Salário        : ");
         setSalario(Double.parseDouble(ent.nextLine()));
     }

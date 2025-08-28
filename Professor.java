@@ -66,7 +66,6 @@ public class Professor extends Colaborador {
     }
 
     public void entrada() {
-        Scanner ent = new Scanner(System.in);
         super.entrada();
         System.out.print("Titulação      : ");
         setTitulacao(ent.nextLine());

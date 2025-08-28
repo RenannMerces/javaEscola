@@ -75,8 +75,6 @@ public class Aluno extends Pessoa {
     }
 
     public void entrada() {
-        Scanner ent = new Scanner(System.in);
-        // Reaproveitamento do método entrada da superclasse.
         super.entrada();
         System.out.print("Código Curso   : ");
         setCodigoCurso(Integer.parseInt(ent.nextLine()));

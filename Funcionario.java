@@ -3,9 +3,10 @@ package escola;
 import java.util.Scanner;
 
 public class Funcionario extends Colaborador {
+    //*------------------ Atributos----------------*//
     String funcao;
 
-    // Getter e Setter
+    //* ------------------ Getters e Setters--------------- *//
     public String getFuncao() {
         return funcao;
     }
@@ -16,7 +17,7 @@ public class Funcionario extends Colaborador {
         }
     }
 
-    // Construtores
+    //* -------------- Construtores ----------------- *//
     public Funcionario() {
         super();
     }
@@ -51,30 +52,21 @@ public class Funcionario extends Colaborador {
         setFuncao(funcao);
     }
 
-    // Métodos
+     //* ----------------- Métodos ------------------ *//
     public void cadastrar(String matricula, String nome, String celular, int idade,
         int codigoCarreira, double salario, String funcao) {
         super.cadastrar(matricula, nome, celular, idade, codigoCarreira, salario);
         setFuncao(funcao);
     }
 
-    @Override
     public void imprimir() {
-        // Reaproveitamento do método imprimir da superclasse.
         super.imprimir();
         System.out.println("Função         : " + getFuncao());
     }
 
-    @Override
     public void entrada() {
-        Scanner ent = new Scanner(System.in);
-
-        // Reaproveitamento do método entrada da superclasse.
         super.entrada();
-
         System.out.print("Função         : ");
         setFuncao(ent.nextLine());
-
-        // Não fechar o Scanner (para não fechar System.in)
     }
 }
